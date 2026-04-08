@@ -154,19 +154,52 @@ if (contactForm) {
 
     if (!valid) return;
 
-    // Show success (replace with actual form submission)
     const btn = contactForm.querySelector('button[type="submit"]');
     const originalText = btn.innerHTML;
-    btn.innerHTML = '✓ Anfrage gesendet!';
-    btn.style.background = '#10b981';
+    btn.innerHTML = 'Wird gesendet...';
     btn.disabled = true;
 
-    setTimeout(() => {
-      btn.innerHTML = originalText;
-      btn.style.background = '';
-      btn.disabled = false;
-      contactForm.reset();
-    }, 3000);
+    fetch('/api/kontakt', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name: name.value,
+        email: email.value,
+        phone: contactForm.querySelector('#phone').value,
+        website: contactForm.querySelector('#website').value,
+        message: message.value
+      })
+    })
+      .then(res => res.json())
+      .then(data => {
+        if (data.success) {
+          btn.innerHTML = '✓ Anfrage gesendet!';
+          btn.style.background = '#10b981';
+          contactForm.reset();
+          setTimeout(() => {
+            btn.innerHTML = originalText;
+            btn.style.background = '';
+            btn.disabled = false;
+          }, 3000);
+        } else {
+          btn.innerHTML = 'Fehler – bitte erneut versuchen';
+          btn.style.background = '#ef4444';
+          setTimeout(() => {
+            btn.innerHTML = originalText;
+            btn.style.background = '';
+            btn.disabled = false;
+          }, 3000);
+        }
+      })
+      .catch(() => {
+        btn.innerHTML = 'Fehler – bitte erneut versuchen';
+        btn.style.background = '#ef4444';
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+          btn.style.background = '';
+          btn.disabled = false;
+        }, 3000);
+      });
   });
 }
 
