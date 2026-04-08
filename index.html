@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conversion-optimierte Websites für KMU – mehr Anfragen, mehr Kunden, messbare Ergebnisse. Kostenloses Erstgespräch vereinbaren.">
+  <meta name="robots" content="index, follow">
+  <title>WebConvert – Conversion-optimierte Websites für KMU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">◆</span> WebConvert
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#leistungen" class="nav__link">Leistungen</a></li>
+        <li><a href="#prozess" class="nav__link">Ablauf</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#referenzen" class="nav__link">Referenzen</a></li>
+        <li><a href="#ueber" class="nav__link">Über mich</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+        <li><a href="#kontakt" class="nav__cta-link">Erstgespräch buchen</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Design-Modus wechseln">
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__content" data-animate="fade-up">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Freie Kapazitäten im Q2 2026
+        </div>
+        <h1 class="hero__title">
+          Ihre Website soll <span class="hero__highlight">Kunden bringen</span> – nicht nur gut aussehen.
+        </h1>
+        <p class="hero__subtitle">
+          Ich erstelle conversion-optimierte Websites für Handwerker, Dienstleister und lokale Unternehmen. Damit aus Besuchern zahlende Kunden werden – messbar und nachweisbar.
+        </p>
+        <div class="hero__ctas">
+          <a href="#kontakt" class="btn btn--primary btn--lg">
+            Kostenloses Erstgespräch vereinbaren
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#portfolio" class="btn btn--outline btn--lg">
+            Portfolio ansehen
+          </a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__trust-item">
+            <div class="hero__trust-stars">★★★★★</div>
+            <span>4,9 / 5 bei Google</span>
+          </div>
+          <div class="hero__trust-divider"></div>
+          <div class="hero__trust-item">
+            <span class="hero__trust-number">50+</span>
+            <span>Projekte umgesetzt</span>
+          </div>
+          <div class="hero__trust-divider"></div>
+          <div class="hero__trust-item">
+            <span class="hero__trust-number">Ø +67%</span>
+            <span>mehr Anfragen</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual" data-animate="fade-left">
+        <div class="hero__mockup">
+          <div class="hero__mockup-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="hero__mockup-content">
+            <div class="hero__mockup-header"></div>
+            <div class="hero__mockup-text"></div>
+            <div class="hero__mockup-text hero__mockup-text--short"></div>
+            <div class="hero__mockup-btn"></div>
+            <div class="hero__mockup-grid">
+              <div class="hero__mockup-card"></div>
+              <div class="hero__mockup-card"></div>
+              <div class="hero__mockup-card"></div>
+            </div>
+            <div class="hero__mockup-metrics">
+              <div class="hero__mockup-metric">
+                <div class="hero__mockup-metric-bar" style="--h:70%"></div>
+                <div class="hero__mockup-metric-bar" style="--h:85%"></div>
+                <div class="hero__mockup-metric-bar" style="--h:95%"></div>
+              </div>
+              <div class="hero__mockup-metric-label">Conversion ↑</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+    </div>
+  </header>
+
+  <!-- Logos -->
+  <section class="logos" data-animate="fade-up">
+    <div class="container">
+      <p class="logos__label">Vertrauen von Unternehmen aus verschiedenen Branchen</p>
+      <div class="logos__grid">
+        <div class="logos__item">Müller & Söhne<br><small>Handwerk</small></div>
+        <div class="logos__item">TechVision<br><small>IT-Beratung</small></div>
+        <div class="logos__item">Praxis Dr. Weber<br><small>Gesundheit</small></div>
+        <div class="logos__item">GreenScape<br><small>Garten & Landschaft</small></div>
+        <div class="logos__item">FinanzPlus<br><small>Finanzberatung</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem / Lösung -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <div class="problem__grid">
+        <div class="problem__pain" data-animate="fade-right">
+          <div class="problem__label problem__label--red">Das Problem</div>
+          <h2 class="section__title">Kommt Ihnen das bekannt vor?</h2>
+          <ul class="problem__list">
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--red">✕</span>
+              <div>
+                <strong>Ihre Website bringt kaum Anfragen</strong>
+                <p>Besucher kommen, schauen kurz – und sind wieder weg. Ohne Kontaktaufnahme.</p>
+              </div>
+            </li>
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--red">✕</span>
+              <div>
+                <strong>Die Seite wirkt veraltet</strong>
+                <p>Kunden urteilen in 3 Sekunden. Ein veraltetes Design kostet Sie Vertrauen und Aufträge.</p>
+              </div>
+            </li>
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--red">✕</span>
+              <div>
+                <strong>Sie haben keine Zeit für Marketing</strong>
+                <p>Ihr Tagesgeschäft lässt keinen Raum, sich auch noch um die Website zu kümmern.</p>
+              </div>
+            </li>
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--red">✕</span>
+              <div>
+                <strong>Unsicherheit bei der Investition</strong>
+                <p>Sie fragen sich: Lohnt sich eine neue Website wirklich? Was bekomme ich konkret?</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="problem__solution" data-animate="fade-left">
+          <div class="problem__label problem__label--green">Die Lösung</div>
+          <h2 class="section__title">Eine Website, die für Sie arbeitet.</h2>
+          <ul class="problem__list">
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--green">✓</span>
+              <div>
+                <strong>Conversion-Optimierung statt Bauchgefühl</strong>
+                <p>Jedes Element ist darauf ausgelegt, Besucher zu Kunden zu machen – datenbasiert und erprobt.</p>
+              </div>
+            </li>
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--green">✓</span>
+              <div>
+                <strong>Modernes Design, das Vertrauen schafft</strong>
+                <p>Professionell, schnell, mobiloptimiert – Ihre digitale Visitenkarte, die überzeugt.</p>
+              </div>
+            </li>
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--green">✓</span>
+              <div>
+                <strong>Alles aus einer Hand</strong>
+                <p>Von der Strategie über Design bis zur Umsetzung – Sie müssen sich um nichts kümmern.</p>
+              </div>
+            </li>
+            <li class="problem__item">
+              <span class="problem__icon problem__icon--green">✓</span>
+              <div>
+                <strong>Messbare Ergebnisse, kein Rätselraten</strong>
+                <p>Sie sehen schwarz auf weiß, wie Ihre neue Website performt – mit konkreten Zahlen.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leistungen -->
+  <section class="services" id="leistungen">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Leistungen</span>
+        <h2 class="section__title">Was ich für Sie tue</h2>
+        <p class="section__desc">Vier Kernleistungen, die Ihr Unternehmen digital nach vorne bringen.</p>
+      </div>
+      <div class="services__grid">
+        <div class="services__card" data-animate="fade-up" data-delay="0">
+          <div class="services__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="services__title">Website-Relaunch</h3>
+          <p class="services__text">Ihre bestehende Website wird von Grund auf neu gedacht – mit modernem Design, klarer Struktur und dem Ziel, Besucher in Kunden zu verwandeln.</p>
+          <div class="services__result">
+            <span class="services__result-icon">↗</span>
+            Ø 67% mehr Kontaktanfragen nach Relaunch
+          </div>
+        </div>
+        <div class="services__card" data-animate="fade-up" data-delay="100">
+          <div class="services__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+          </div>
+          <h3 class="services__title">Landingpages</h3>
+          <p class="services__text">Hochkonvertierende Landingpages für Ihre Kampagnen, Angebote oder spezifische Dienstleistungen – perfekt abgestimmt auf Ihre Zielgruppe.</p>
+          <div class="services__result">
+            <span class="services__result-icon">↗</span>
+            Conversion-Raten von bis zu 12% erreichbar
+          </div>
+        </div>
+        <div class="services__card" data-animate="fade-up" data-delay="200">
+          <div class="services__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+          </div>
+          <h3 class="services__title">SEO-Grundlagen</h3>
+          <p class="services__text">Technisches SEO, lokale Suchoptimierung und Content-Struktur – damit Ihre Kunden Sie auch bei Google finden, nicht nur Ihre Konkurrenz.</p>
+          <div class="services__result">
+            <span class="services__result-icon">↗</span>
+            Top-10-Rankings für lokale Suchbegriffe
+          </div>
+        </div>
+        <div class="services__card" data-animate="fade-up" data-delay="300">
+          <div class="services__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3 class="services__title">Wartung & Betreuung</h3>
+          <p class="services__text">Updates, Sicherheit, Performance-Monitoring und kleine Anpassungen – damit Ihre Website dauerhaft optimal läuft, ohne dass Sie sich darum kümmern müssen.</p>
+          <div class="services__result">
+            <span class="services__result-icon">↗</span>
+            99,9% Uptime und regelmäßige Optimierung
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prozess -->
+  <section class="process" id="prozess">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Ablauf</span>
+        <h2 class="section__title">In 5 Schritten zu Ihrer neuen Website</h2>
+        <p class="section__desc">Transparent, planbar und ohne böse Überraschungen.</p>
+      </div>
+      <div class="process__timeline">
+        <div class="process__step" data-animate="fade-up" data-delay="0">
+          <div class="process__number">01</div>
+          <div class="process__content">
+            <h3>Kostenloses Erstgespräch</h3>
+            <p>Wir sprechen über Ihre Ziele, Zielgruppe und Herausforderungen. Sie erhalten eine ehrliche Einschätzung und ein unverbindliches Angebot.</p>
+            <span class="process__duration">30 Min. – kostenlos</span>
+          </div>
+        </div>
+        <div class="process__step" data-animate="fade-up" data-delay="100">
+          <div class="process__number">02</div>
+          <div class="process__content">
+            <h3>Strategie & Konzept</h3>
+            <p>Ich analysiere Ihre Branche, Konkurrenz und Zielgruppe. Daraus entsteht ein Konzept, das auf messbare Ergebnisse ausgelegt ist.</p>
+            <span class="process__duration">Woche 1–2</span>
+          </div>
+        </div>
+        <div class="process__step" data-animate="fade-up" data-delay="200">
+          <div class="process__number">03</div>
+          <div class="process__content">
+            <h3>Design & Abstimmung</h3>
+            <p>Sie erhalten einen Designentwurf zur Freigabe. Ihr Feedback wird eingearbeitet, bis Sie 100% zufrieden sind.</p>
+            <span class="process__duration">Woche 2–3</span>
+          </div>
+        </div>
+        <div class="process__step" data-animate="fade-up" data-delay="300">
+          <div class="process__number">04</div>
+          <div class="process__content">
+            <h3>Umsetzung & Testing</h3>
+            <p>Ihre Website wird pixel-perfekt umgesetzt, auf allen Geräten getestet und für Geschwindigkeit und SEO optimiert.</p>
+            <span class="process__duration">Woche 3–5</span>
+          </div>
+        </div>
+        <div class="process__step" data-animate="fade-up" data-delay="400">
+          <div class="process__number">05</div>
+          <div class="process__content">
+            <h3>Launch & Optimierung</h3>
+            <p>Go-Live! Danach überwache ich die Performance und optimiere kontinuierlich, damit Ihre Ergebnisse immer besser werden.</p>
+            <span class="process__duration">Ab Woche 5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Portfolio</span>
+        <h2 class="section__title">Ergebnisse, die überzeugen</h2>
+        <p class="section__desc">Echte Projekte, echte Zahlen, echte Ergebnisse.</p>
+      </div>
+      <div class="portfolio__grid">
+        <div class="portfolio__card" data-animate="fade-up" data-delay="0">
+          <div class="portfolio__image">
+            <div class="portfolio__image-placeholder">
+              <span>Müller & Söhne</span>
+              <small>Sanitär & Heizung</small>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <h3>Müller & Söhne – Sanitärbetrieb</h3>
+            <p>Kompletter Website-Relaunch mit Fokus auf lokale Suchmaschinenoptimierung und Anfragen-Generierung.</p>
+            <div class="portfolio__metrics">
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value portfolio__metric-value--green">+143%</span>
+                <span class="portfolio__metric-label">mehr Anfragen</span>
+              </div>
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value">3,2s → 0,8s</span>
+                <span class="portfolio__metric-label">Ladezeit</span>
+              </div>
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value">#1</span>
+                <span class="portfolio__metric-label">Google lokal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio__card" data-animate="fade-up" data-delay="100">
+          <div class="portfolio__image">
+            <div class="portfolio__image-placeholder portfolio__image-placeholder--alt">
+              <span>Praxis Dr. Weber</span>
+              <small>Zahnarztpraxis</small>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <h3>Praxis Dr. Weber – Zahnarztpraxis</h3>
+            <p>Neue Website mit Online-Terminbuchung und patientenfreundlichem Design für mehr Neupatienten.</p>
+            <div class="portfolio__metrics">
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value portfolio__metric-value--green">+89%</span>
+                <span class="portfolio__metric-label">Neupatienten</span>
+              </div>
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value">4,1s → 1,1s</span>
+                <span class="portfolio__metric-label">Ladezeit</span>
+              </div>
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value">62%</span>
+                <span class="portfolio__metric-label">Online-Termine</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio__card" data-animate="fade-up" data-delay="200">
+          <div class="portfolio__image">
+            <div class="portfolio__image-placeholder portfolio__image-placeholder--dark">
+              <span>GreenScape</span>
+              <small>Garten & Landschaft</small>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <h3>GreenScape – Gartenbau</h3>
+            <p>Landingpage-Kampagne für saisonale Angebote mit gezielter Conversion-Optimierung.</p>
+            <div class="portfolio__metrics">
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value portfolio__metric-value--green">+210%</span>
+                <span class="portfolio__metric-label">Conversion Rate</span>
+              </div>
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value">2,8s → 0,9s</span>
+                <span class="portfolio__metric-label">Ladezeit</span>
+              </div>
+              <div class="portfolio__metric">
+                <span class="portfolio__metric-value">8,4%</span>
+                <span class="portfolio__metric-label">LP-Conversion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof / Testimonials -->
+  <section class="testimonials" id="referenzen">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Kundenstimmen</span>
+        <h2 class="section__title">Was meine Kunden sagen</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonials__card" data-animate="fade-up" data-delay="0">
+          <div class="testimonials__stars">★★★★★</div>
+          <blockquote class="testimonials__quote">
+            „Innerhalb von 3 Monaten nach dem Relaunch haben sich unsere Anfragen verdoppelt. Die Investition hat sich schneller bezahlt gemacht als gedacht. Absolut empfehlenswert!"
+          </blockquote>
+          <div class="testimonials__author">
+            <div class="testimonials__avatar">TM</div>
+            <div>
+              <strong>Thomas Müller</strong>
+              <span>Geschäftsführer, Müller & Söhne GmbH</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__card" data-animate="fade-up" data-delay="100">
+          <div class="testimonials__stars">★★★★★</div>
+          <blockquote class="testimonials__quote">
+            „Endlich eine Website, die unsere Patienten nutzen können, ohne frustriert aufzugeben. Die Online-Terminbuchung hat unseren Empfang massiv entlastet."
+          </blockquote>
+          <div class="testimonials__author">
+            <div class="testimonials__avatar">SW</div>
+            <div>
+              <strong>Dr. Sarah Weber</strong>
+              <span>Inhaberin, Zahnarztpraxis Dr. Weber</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__card" data-animate="fade-up" data-delay="200">
+          <div class="testimonials__stars">★★★★★</div>
+          <blockquote class="testimonials__quote">
+            „Ich war skeptisch, ob sich eine neue Website wirklich lohnt. Die Zahlen sprechen für sich: 210% mehr Conversions. Der Prozess war unkompliziert und transparent."
+          </blockquote>
+          <div class="testimonials__author">
+            <div class="testimonials__avatar">MK</div>
+            <div>
+              <strong>Markus Klein</strong>
+              <span>Inhaber, GreenScape Gartenbau</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__logos" data-animate="fade-up">
+        <p>Bekannt aus & Partner von</p>
+        <div class="testimonials__logo-grid">
+          <span>Google Partner</span>
+          <span>WordPress VIP</span>
+          <span>IHK Mitglied</span>
+          <span>BVDW</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Über mich -->
+  <section class="about" id="ueber">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image" data-animate="fade-right">
+          <div class="about__image-placeholder">
+            <div class="about__image-icon">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <span>Ihr Foto hier</span>
+          </div>
+        </div>
+        <div class="about__content" data-animate="fade-left">
+          <span class="section__tag">Über mich</span>
+          <h2 class="section__title">Die Person hinter WebConvert</h2>
+          <p class="about__text">
+            Hallo, ich bin <strong>[Ihr Name]</strong> – Webdesigner und Conversion-Spezialist mit über 8 Jahren Erfahrung. Nach meiner Arbeit in mehreren Digitalagenturen habe ich mich auf das spezialisiert, was wirklich zählt: <strong>Websites, die Ergebnisse liefern</strong>.
+          </p>
+          <p class="about__text">
+            Ich habe über 50 Websites für KMU erstellt und eines gelernt: Schönes Design allein bringt keine Kunden. Deshalb kombiniere ich bewährte Conversion-Strategien mit modernem Design – für Websites, die nicht nur gut aussehen, sondern auch verkaufen.
+          </p>
+          <div class="about__usp">
+            <div class="about__usp-item">
+              <strong>Spezialisiert auf KMU</strong>
+              <p>Ich verstehe die Herausforderungen kleiner und mittlerer Unternehmen.</p>
+            </div>
+            <div class="about__usp-item">
+              <strong>Datengetrieben</strong>
+              <p>Jede Entscheidung basiert auf Daten, nicht auf Bauchgefühl.</p>
+            </div>
+            <div class="about__usp-item">
+              <strong>Ergebnisorientiert</strong>
+              <p>Ich messe Erfolg in Anfragen und Umsatz, nicht in Designpreisen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">FAQ</span>
+        <h2 class="section__title">Häufig gestellte Fragen</h2>
+      </div>
+      <div class="faq__list" data-animate="fade-up">
+        <details class="faq__item">
+          <summary class="faq__question">
+            Was kostet eine Website?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Die Kosten hängen vom Umfang ab. Eine typische KMU-Website liegt zwischen 3.000 € und 8.000 €, Landingpages ab 1.500 €. Im kostenlosen Erstgespräch erhalten Sie ein individuelles Angebot – transparent und ohne versteckte Kosten.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Wie lange dauert die Erstellung?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>In der Regel 4–6 Wochen vom Erstgespräch bis zum Launch. Einfache Landingpages können in 2 Wochen fertig sein. Sie erhalten zu Beginn einen konkreten Zeitplan.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Muss ich Texte und Bilder selbst liefern?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Nicht unbedingt. Ich kann die Texterstellung und Bildrecherche übernehmen oder mit Ihren vorhandenen Materialien arbeiten. Branchenfotos und persönliche Bilder machen die Seite authentischer – dabei unterstütze ich Sie gerne mit Tipps.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Ist die Website DSGVO-konform?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Ja, selbstverständlich. Alle Websites werden DSGVO-konform erstellt: Cookie-Banner, Datenschutzerklärung, korrektes Impressum, sichere Formulare. Bei Bedarf arbeite ich mit einem spezialisierten Rechtsanwalt zusammen.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Was passiert nach dem Launch?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Sie erhalten eine Einweisung in Ihre Website. Optional biete ich Wartungspakete an, die Updates, Sicherheit, Backups und kleine Anpassungen beinhalten – damit Ihre Website dauerhaft optimal performt.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Welches CMS wird verwendet?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Je nach Anforderung setze ich auf WordPress, Webflow oder individuelle Lösungen. Das CMS wird passend zu Ihren Bedürfnissen gewählt – damit Sie Inhalte selbst pflegen können, wenn Sie möchten.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Kann ich meine bestehende Domain behalten?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Ja, Ihre Domain bleibt bei Ihnen. Ich kümmere mich um den technischen Umzug, sodass der Wechsel nahtlos funktioniert – ohne Ausfallzeit.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            Wie messen Sie den Erfolg?
+            <span class="faq__toggle">+</span>
+          </summary>
+          <div class="faq__answer">
+            <p>Ich richte Google Analytics und ein Conversion-Tracking ein. Sie erhalten regelmäßige Reports mit den wichtigsten Kennzahlen: Besucher, Anfragen, Conversion-Rate, Ladezeit und Rankings.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Finaler CTA -->
+  <section class="cta" id="kontakt">
+    <div class="container">
+      <div class="cta__inner" data-animate="fade-up">
+        <div class="cta__content">
+          <span class="section__tag section__tag--light">Bereit?</span>
+          <h2 class="cta__title">Lassen Sie uns über Ihre neue Website sprechen.</h2>
+          <p class="cta__text">
+            In einem kostenlosen, 30-minütigen Erstgespräch analysieren wir Ihre aktuelle Situation und ich zeige Ihnen, welches Potenzial in Ihrer Website steckt. Unverbindlich und ohne Verkaufsdruck.
+          </p>
+          <ul class="cta__benefits">
+            <li>✓ Kostenlos und unverbindlich</li>
+            <li>✓ Konkrete Handlungsempfehlungen</li>
+            <li>✓ Individuelles Angebot innerhalb von 48h</li>
+          </ul>
+        </div>
+        <form class="cta__form" id="contactForm" novalidate>
+          <div class="form__group">
+            <label for="name" class="form__label">Name *</label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="Max Mustermann" required>
+          </div>
+          <div class="form__group">
+            <label for="email" class="form__label">E-Mail *</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="max@firma.de" required>
+          </div>
+          <div class="form__group">
+            <label for="phone" class="form__label">Telefon (optional)</label>
+            <input type="tel" id="phone" name="phone" class="form__input" placeholder="+49 123 456789">
+          </div>
+          <div class="form__group">
+            <label for="website" class="form__label">Aktuelle Website (optional)</label>
+            <input type="url" id="website" name="website" class="form__input" placeholder="www.ihre-firma.de">
+          </div>
+          <div class="form__group">
+            <label for="message" class="form__label">Was ist Ihr größtes Ziel? *</label>
+            <textarea id="message" name="message" class="form__input form__textarea" placeholder="z.B. Mehr Anfragen über die Website generieren..." required></textarea>
+          </div>
+          <div class="form__group form__group--checkbox">
+            <input type="checkbox" id="privacy" name="privacy" required>
+            <label for="privacy" class="form__label--small">Ich habe die <a href="#datenschutz">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu. *</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full">
+            Kostenloses Erstgespräch anfragen
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <p class="form__note">Antwort innerhalb von 24 Stunden – garantiert.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-icon">◆</span> WebConvert
+          </a>
+          <p>Conversion-optimierte Websites für KMU im deutschsprachigen Raum. Mehr Anfragen, mehr Kunden, messbare Ergebnisse.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#prozess">Ablauf</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#referenzen">Referenzen</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Rechtliches</h4>
+          <ul>
+            <li><a href="#impressum">Impressum</a></li>
+            <li><a href="#datenschutz">Datenschutz</a></li>
+            <li><a href="#agb">AGB</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Kontakt</h4>
+          <p>
+            <a href="mailto:hallo@webconvert.de">hallo@webconvert.de</a><br>
+            <a href="tel:+491234567890">+49 123 456 7890</a>
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="LinkedIn" class="footer__social-link">in</a>
+            <a href="#" aria-label="Instagram" class="footer__social-link">ig</a>
+            <a href="#" aria-label="Xing" class="footer__social-link">xi</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 WebConvert. Alle Rechte vorbehalten.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="sticky-cta" id="stickyCta">
+    <a href="#kontakt" class="btn btn--primary btn--full">
+      Erstgespräch vereinbaren
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
